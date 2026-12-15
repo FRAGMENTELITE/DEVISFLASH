@@ -31,11 +31,32 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data: blob:; img-src 'self' https: data: blob:;connect-src 'self' https://*.supabase.co https://*.stripe.com https://www.googletagmanager.com https://www.googleapis.com https://accounts.google.com;}"
+          "value": "default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data: blob:; img-src 'self' https: data: blob:;connect-src 'self' https://*.supabase.co https://*.stripe.com https://www.googletagmanager.com https://www.googleapis.com https://accounts.google.com;"
+        }
       ]
     }
   ],
   "redirects": [
+    {
+      "source": "/duree-validite-devis-3-mois/",
+      "destination": "/duree-validite-devis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/duree-validite-devis-3-mois",
+      "destination": "/duree-validite-devis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/verif-facturx-rapport-0-erreur/",
+      "destination": "/convertir-jspdf-en-facturx/",
+      "statusCode": 301
+    },
+    {
+      "source": "/verif-facturx-rapport-0-erreur",
+      "destination": "/convertir-jspdf-en-facturx/",
+      "statusCode": 301
+    },
     {
       "source": "/:path*.html",
       "destination": "/:path*/",
