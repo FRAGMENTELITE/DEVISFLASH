@@ -38,6 +38,16 @@
   ],
   "redirects": [
     {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/duree-validite-devis-3-mois/",
       "destination": "/duree-validite-devis/",
       "statusCode": 301
